@@ -1,0 +1,8 @@
+# Arquivos-fonte (ficam no Drive; o site usa assets/img)
+/IMG_*.PNG
+/51C02AAA-*.png
+/PLANEJAMENTO.md
+.claude/
+desktop.ini
+.DS_Store
+Thumbs.db
